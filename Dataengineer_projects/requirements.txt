@@ -1,0 +1,10 @@
+sqlalchemy
+psycopg2-binary
+boto3
+pandas
+duckdb
+fastapi
+uvicorn
+cryptography
+pyspark
+pytest
